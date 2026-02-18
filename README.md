@@ -12,3 +12,4 @@ git clone https://github.com/rangzen/agent-stuff
 
 - [AGENTS.md](https://agents.md)
 - [Agent Skills](https://agentskills.io)
+- [Armin Ronacher (mitsuhiko)'s agent-stuff](https://github.com/mitsuhiko/agent-stuff)
